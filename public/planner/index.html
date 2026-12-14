@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding planner</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="theme-color" content="#f7f4f0">
+<base href="/planner/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=2">
+</head>
+<body>
+<header id="topbar" class="hidden">
+  <div class="brand"><span id="brand-name">Wedding planner</span></div>
+  <nav id="nav">
+    <a href="#/wedding" data-i18n="nav.wedding">Wedding</a>
+    <a href="#/households" data-i18n="nav.households">Households</a>
+    <a href="#/guests" data-i18n="nav.guests">Guests</a>
+    <a href="#/groups" data-i18n="nav.groups">Groups</a>
+    <a href="#/messages" data-i18n="nav.messages">Messages</a>
+    <a href="#/photos" data-i18n="nav.photos">Photos</a>
+    <a href="#/tasks" data-i18n="nav.tasks">Tasks</a>
+    <a href="#/events" data-i18n="nav.events">Events</a>
+    <a href="#/seating" data-i18n="nav.seating">Seating</a>
+    <a href="#/moodboard" data-i18n="nav.moodboard">Moodboard</a>
+    <a href="#/notes" data-i18n="nav.notes">Notes</a>
+    <a href="#/budget" data-i18n="nav.budget">Budget</a>
+    <a href="#/vendors" data-i18n="nav.vendors">Vendors</a>
+    <a href="#/registry" data-i18n="nav.registry">Registry</a>
+    <a href="#/invitation" data-i18n="nav.invitation">Invitation</a>
+    <a href="#/storage" data-i18n="nav.storage">Storage</a>
+  </nav>
+  <div class="spacer"></div>
+  <select id="lang-select" class="lang" title="Language / Taal / Langue">
+    <option value="nl">NL</option>
+    <option value="fr">FR</option>
+    <option value="en">EN</option>
+  </select>
+  <button id="account-btn" class="ghost" data-i18n="topbar.account">Account</button>
+  <button id="logout-btn" class="ghost" data-i18n="topbar.logout">Log out</button>
+</header>
+
+<main id="app">
+  <section id="view-login" class="card narrow hidden">
+    <svg class="orn" viewBox="0 0 130 12" fill="none" aria-hidden="true"><path d="M4 6h48M78 6h48" stroke="currentColor" stroke-width="1"/><path d="M65 1l5 5-5 5-5-5z" fill="currentColor"/></svg>
+    <h1>Wedding planner</h1>
+    <p class="muted" data-i18n="login.tagline">Log in to manage your wedding.</p>
+    <form id="login-form">
+      <label><span data-i18n="login.email">Email</span> <input type="email" name="email" required autocomplete="username"></label>
+      <label><span data-i18n="login.password">Password</span> <input type="password" name="password" required autocomplete="current-password"></label>
+      <button type="submit" class="primary" data-i18n="login.submit">Log in</button>
+      <p id="login-error" class="error hidden"></p>
+    </form>
+  </section>
+  <section id="view-main" class="hidden"></section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+<script src="app.js?v=7"></script>
+</body>
+</html>
